@@ -1,19 +1,19 @@
 {
-    "version":  "1.0.78",
-    "buildNumber":  78,
+    "version":  "1.0.79",
+    "buildNumber":  79,
     "releaseDate":  "2026-11-16",
-    "apkUrl":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.78-78",
+    "apkUrl":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.79-79",
     "apkSizeMB":  26.7,
     "apkUrls":  {
-                    "armeabi-v7a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-armeabi-v7a.apk?v=1.0.78-78",
-                    "arm64-v8a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.78-78",
-                    "x86_64":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-x86_64.apk?v=1.0.78-78"
+                    "armeabi-v7a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-armeabi-v7a.apk?v=1.0.79-79",
+                    "arm64-v8a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.79-79",
+                    "x86_64":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-x86_64.apk?v=1.0.79-79"
                 },
     "sha256":  {
-                   "armeabi-v7a":  "396aab7693f7f5da119382e2863bb29cad7487307776861973012cf9c9e5f81b",
-                   "arm64-v8a":  "f277a4697c9be2a48990e5624931921b5e8bfb217aacc06c786fcefea308f03b",
-                   "x86_64":  "213204f9ed7138186d9568c45f52c9e0d0a115b96f5d2f1b0cbd6fd96507565a"
+                   "armeabi-v7a":  "d5722f93c79b84f1b70e447dc6de6fcc1515a3c2e20787d6b3c59816e493cdfb",
+                   "arm64-v8a":  "dbed8a1e11eab4ef9facefc5689356f111191f8af03c1ee996cf59f126289d9d",
+                   "x86_64":  "3fd30e9b3df36d453f563680bf26de7eb011c4d6aa43595fe4da552996c890f5"
                },
     "forceUpdate":  true,
-    "changelog":  "v1.0.78 Yenilikler:\n• Canlı Yayın: Yanlışlıkla ekrana dokunup sarma sorunu giderildi.\n• Profil Menüsü: Tek dokunuşla listeyi yenileme butonu eklendi.\n• Canlı Sohbet: Güvenlik açıkları kapatıldı, sesli mesaj desteği eklendi.\n• Performans: Bellek tüketimi düşürüldü, hız artırıldı."
+    "changelog":  "v1.0.79 Yenilikler:\n• Canlı Yayın: Yanlışlıkla ekrana dokunup sarma sorunu giderildi.\n• Profil Menüsü: Tek dokunuşla listeyi yenileme butonu eklendi.\n• Canlı Sohbet: Güvenlik açıkları kapatıldı, sesli mesaj desteği eklendi.\n• Performans: Bellek tüketimi düşürüldü, hız artırıldı."
 }
