@@ -1,19 +1,19 @@
 {
-    "version":  "1.0.79",
-    "buildNumber":  79,
-    "releaseDate":  "2026-11-16",
-    "apkUrl":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.79-79",
-    "apkSizeMB":  26.7,
+    "version":  "1.0.82",
+    "buildNumber":  82,
+    "releaseDate":  "2026-11-30",
+    "apkUrl":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.82-82",
+    "apkSizeMB":  26.9,
     "apkUrls":  {
-                    "armeabi-v7a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-armeabi-v7a.apk?v=1.0.79-79",
-                    "arm64-v8a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.79-79",
-                    "x86_64":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-x86_64.apk?v=1.0.79-79"
+                    "armeabi-v7a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-armeabi-v7a.apk?v=1.0.82-82",
+                    "arm64-v8a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.82-82",
+                    "x86_64":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-x86_64.apk?v=1.0.82-82"
                 },
     "sha256":  {
-                   "armeabi-v7a":  "d5722f93c79b84f1b70e447dc6de6fcc1515a3c2e20787d6b3c59816e493cdfb",
-                   "arm64-v8a":  "dbed8a1e11eab4ef9facefc5689356f111191f8af03c1ee996cf59f126289d9d",
-                   "x86_64":  "3fd30e9b3df36d453f563680bf26de7eb011c4d6aa43595fe4da552996c890f5"
+                   "armeabi-v7a":  "c48695523ddcc9f190736c5fba053863793c7dda541163e878a8663862525ca3",
+                   "arm64-v8a":  "ac1d588e18e8ee20a27bc7bdcaed70b31c4601e8d259fef8002f7a9e54e92292",
+                   "x86_64":  "3f8a5eb97e4b2677dfb4c1720d81642d849c2078c711f09326d2c711f1917858"
                },
     "forceUpdate":  true,
-    "changelog":  "v1.0.79 Yenilikler:\n• Canlı Yayın: Yanlışlıkla ekrana dokunup sarma sorunu giderildi.\n• Profil Menüsü: Tek dokunuşla listeyi yenileme butonu eklendi.\n• Canlı Sohbet: Güvenlik açıkları kapatıldı, sesli mesaj desteği eklendi.\n• Performans: Bellek tüketimi düşürüldü, hız artırıldı."
+    "changelog":  "v1.0.82 Yenilikler:\r\n• TV Arayüz \u0026 Sidebar: Netflix/VisionOS çift bölümlü cam tasarım, entegre arama hapı ve akıcı kumanda geçişi eklendi.\r\n• Canlı Yayın Oynatıcı: Yayın Akışı (EPG) ve Bilgi ekranlarına kumanda odaklı kapat butonu ve TiviMate çift panel eklendi.\r\n• Film \u0026 Dizi Detay: TMDb oyuncu kadrosu, akıllı 4K/HDR/Atmos rozetleri ve bölüm izleme ilerleme barları eklendi.\r\n• Kumanda \u0026 Navigasyon: D-Pad odak kayıpları çözüldü, otomatik merkezlemeli dikey kaydırma ve aşamalı geri sağlandı.\r\n• Performans \u0026 Hız: TiviMate tarzı sıcak veri kovaları (BucketManager) ile RAM tüketimi %95 düşürüldü, açılış hızlandırıldı."
 }
