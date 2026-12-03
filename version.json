@@ -1,19 +1,19 @@
 {
-    "version":  "1.0.84",
-    "buildNumber":  84,
-    "releaseDate":  "2026-12-02",
-    "apkUrl":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.84-84",
+    "version":  "1.0.85",
+    "buildNumber":  85,
+    "releaseDate":  "2026-12-03",
+    "apkUrl":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.85-85",
     "apkSizeMB":  27.1,
     "apkUrls":  {
-                    "armeabi-v7a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-armeabi-v7a.apk?v=1.0.84-84",
-                    "arm64-v8a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.84-84",
-                    "x86_64":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-x86_64.apk?v=1.0.84-84"
+                    "armeabi-v7a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-armeabi-v7a.apk?v=1.0.85-85",
+                    "arm64-v8a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.85-85",
+                    "x86_64":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-x86_64.apk?v=1.0.85-85"
                 },
     "sha256":  {
-                   "armeabi-v7a":  "3b7db9b9ae68c8dd3443248e3500a5661816c592341566130bb1d312127f1322",
-                   "arm64-v8a":  "b7648d423c3631d47eb3a31cee35087d08111e11fb784b310435008f6f44d052",
-                   "x86_64":  "d6a36727f29cccd9878d2d67e39a702bebf334b80fa7653149d3dce6dff7d30f"
+                   "armeabi-v7a":  "2da4ed4ad8351b7b6afa733208dc96b77f39edbb4e82a6d04d8bc1fd42112fca",
+                   "arm64-v8a":  "0489e221ca155eac8aa9fafb52682a0f68c294f618db760ea477b529bfeb3a36",
+                   "x86_64":  "74879bf8379ae081c7089c47222dc250a19c99ebe64b1ad92f56168405a29819"
                },
     "forceUpdate":  true,
-    "changelog":  "v1.0.84 Yenilikler:\r\n• Daha Hızlı Açılış ve Akıcı TV Menüsü: Ana sayfa ve kategoriler bekletmeden açılır; sol menüye kullanıcı adı, kalan abonelik süresi ve listeyi sıfırdan yenileme butonu eklendi.\r\n• Kusursuz Kumanda ve Detay Ekranları: Film/dizi sayfalarında kapatma ve bölüm geçişleri kumandaya tam uyumlu hale getirildi; uzun özetler için tam metin penceresi ve kolay ses/altyazı seçimi eklendi.\r\n• Gelişmiş Oynatıcı Kontrolleri: Donma ve takılmalar giderildi; gizli kumanda modunda ileri/geri sarma, uyku zamanlayıcısı ve mobilde kesintisiz Chromecast yayını iyileştirildi.\r\n• Doğru Üyelik Süresi ve Sesli Arama: Abonelik bitiş tarihi saat farkından etkilenmeden doğru gösterilir; TV sesli arama otomatik dil algılama özelliği güçlendirildi.\r\n• Akıllı Arka Plan Güncellemesi: IPTV listeniz gece otomatik yenilenir, bir sonraki açılışta hiçbir yükleme beklemeden anında izlemeye devam edersiniz."
+    "changelog":  "v1.0.85 Yenilikler:\r\n• Daha Hızlı Açılış ve Akıcı TV Menüsü: Ana sayfa ve kategoriler bekletmeden açılır; sol menüye kullanıcı adı, kalan abonelik süresi ve listeyi sıfırdan yenileme butonu eklendi.\r\n• Kusursuz Kumanda ve Detay Ekranları: Film/dizi sayfalarında kapatma ve bölüm geçişleri kumandaya tam uyumlu hale getirildi; uzun özetler için tam metin penceresi ve kolay ses/altyazı seçimi eklendi.\r\n• Gelişmiş Oynatıcı Kontrolleri: Donma ve takılmalar giderildi; gizli kumanda modunda ileri/geri sarma, uyku zamanlayıcısı ve mobilde kesintisiz Chromecast yayını iyileştirildi.\r\n• Doğru Üyelik Süresi ve Sesli Arama: Abonelik bitiş tarihi saat farkından etkilenmeden doğru gösterilir; TV sesli arama otomatik dil algılama özelliği güçlendirildi.\r\n• Akıllı Arka Plan Güncellemesi: IPTV listeniz gece otomatik yenilenir, bir sonraki açılışta hiçbir yükleme beklemeden anında izlemeye devam edersiniz."
 }
