@@ -1,19 +1,19 @@
 {
-    "version":  "1.0.86",
-    "buildNumber":  86,
-    "releaseDate":  "2026-12-04",
-    "apkUrl":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.86-86",
-    "apkSizeMB":  27.2,
+    "version":  "1.0.88",
+    "buildNumber":  88,
+    "releaseDate":  "2026-12-06",
+    "apkUrl":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.88-88",
+    "apkSizeMB":  27.4,
     "apkUrls":  {
-                    "armeabi-v7a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-armeabi-v7a.apk?v=1.0.86-86",
-                    "arm64-v8a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.86-86",
-                    "x86_64":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-x86_64.apk?v=1.0.86-86"
+                    "armeabi-v7a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-armeabi-v7a.apk?v=1.0.88-88",
+                    "arm64-v8a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.88-88",
+                    "x86_64":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-x86_64.apk?v=1.0.88-88"
                 },
     "sha256":  {
-                   "armeabi-v7a":  "c1205909a365159b36e05dc0bb2000d030e55e9a15c23c5d44782979254e58be",
-                   "arm64-v8a":  "de90c808be5d26d3d2bbaf924ebfba7c6c99c1f34883fd73e80627e70c18dd92",
-                   "x86_64":  "51b039caac223e7a38291cca0d2b3b92ef7de37adaa590298d2825f4935e7725"
+                   "armeabi-v7a":  "a2e6e0cad1773dcc901179d10f46b423429fa0b2638fc9f1bd873be60c928deb",
+                   "arm64-v8a":  "834da770a06b782fbe6bbcdefe34cf3a3309e09da1dad9bd832f73194f2858ad",
+                   "x86_64":  "997e2bf737b4d7d003c9e1f851dc539617ca7419361aa530d86fa0cbfd944547"
                },
     "forceUpdate":  true,
-    "changelog":  "v1.0.86 Yenilikler:\r\n• Daha Hızlı Açılış ve Akıcı TV Menüsü: Ana sayfa ve kategoriler bekletmeden açılır; sol menüye kullanıcı adı, kalan abonelik süresi ve listeyi sıfırdan yenileme butonu eklendi.\r\n• Kusursuz Kumanda ve Detay Ekranları: Film/dizi sayfalarında kapatma ve bölüm geçişleri kumandaya tam uyumlu hale getirildi; uzun özetler için tam metin penceresi ve kolay ses/altyazı seçimi eklendi.\r\n• Gelişmiş Oynatıcı Kontrolleri: Donma ve takılmalar giderildi; gizli kumanda modunda ileri/geri sarma, uyku zamanlayıcısı ve mobilde kesintisiz Chromecast yayını iyileştirildi.\r\n• Doğru Üyelik Süresi ve Sesli Arama: Abonelik bitiş tarihi saat farkından etkilenmeden doğru gösterilir; TV sesli arama otomatik dil algılama özelliği güçlendirildi.\r\n• Akıllı Arka Plan Güncellemesi: IPTV listeniz gece otomatik yenilenir, bir sonraki açılışta hiçbir yükleme beklemeden anında izlemeye devam edersiniz."
+    "changelog":  "v1.0.88 Yenilikler:\r\n• Dizi İzleme \u0026 İntroyu Atla Kolaylığı: Dizi oynatıcıya (TV ve Mobil) Önceki/Sonraki Bölüm geçiş butonları eklendi; İntroyu Atla ve otomatik bölüm geçişleri sorunsuz hale getirildi.\r\n• WhatsApp Tarzı Yenilenen Canlı Destek: Sesli mesajlara hız (1x/1.5x/2x) ve dokun-sar oynatıcı, çift dokun beğeni, alıntıya atlama, hazır soru tuşları ve bildirimden hızlı yanıtlama eklendi; çevrimdışı yazılan mesajlar internet gelince otomatik iletilir.\r\n• İnternet Kesintisi Koruması ve Otomatik Devam: Bağlantı koptuğunda TV ve Mobilde anlık uyarı gösterilir; kanallar, yayın akışı (EPG) ve izlediğiniz yayın internet döndüğünde kaldığı yerden otomatik devam eder.\r\n• Canlı Afişler, Şeffaf Altyazı ve Yükleme Ekranı: Afişi olmayan veya yüklenen içerikler için şık görsel geçiş eklendi, yükleme arka planı canlandırıldı, altyazılardaki siyah kutu kaldırılıp şeffaf okunaklı görünüme geçildi.\r\n• Gerçek Ses Güçlendirici ve Akıllı Vitrin: TV\u0027ye Diyalog, Maksimum ve Gece Modu ses profilleri (mobilde %200\u0027e kadar ses artışı), 5 dakikada bir yenilenen Top 10/öneri vitrini ve +18 gizlilik koruması eklendi.\r\n• Akıcı Performans, Harici Oynatıcı ve Kumanda Rahatlığı: Harici oynatıcı dönüşünde kaldığınız sayfaya dönülür; TV ve Mobilde tüm takılmalar, kumanda odak kayıpları ve ekran taşmaları giderildi."
 }
