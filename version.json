@@ -1,19 +1,20 @@
 {
-    "version":  "1.0.88",
-    "buildNumber":  88,
-    "releaseDate":  "2026-12-06",
-    "apkUrl":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.88-88",
-    "apkSizeMB":  27.4,
+    "version":  "1.0.90",
+    "buildNumber":  90,
+    "releaseDate":  "2026-12-10",
+    "releaseTag":  "v1.0.90-b90",
+    "apkUrl":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.90-b90/alfa_iptv_player-arm64-v8a.apk",
+    "apkSizeMB":  27.6,
     "apkUrls":  {
-                    "armeabi-v7a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-armeabi-v7a.apk?v=1.0.88-88",
-                    "arm64-v8a":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-arm64-v8a.apk?v=1.0.88-88",
-                    "x86_64":  "https://media.githubusercontent.com/media/Shellby-Hub/android-mobil-update/main/alfa_iptv_player-x86_64.apk?v=1.0.88-88"
+                    "armeabi-v7a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.90-b90/alfa_iptv_player-armeabi-v7a.apk",
+                    "arm64-v8a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.90-b90/alfa_iptv_player-arm64-v8a.apk",
+                    "x86_64":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.90-b90/alfa_iptv_player-x86_64.apk"
                 },
     "sha256":  {
-                   "armeabi-v7a":  "a2e6e0cad1773dcc901179d10f46b423429fa0b2638fc9f1bd873be60c928deb",
-                   "arm64-v8a":  "834da770a06b782fbe6bbcdefe34cf3a3309e09da1dad9bd832f73194f2858ad",
-                   "x86_64":  "997e2bf737b4d7d003c9e1f851dc539617ca7419361aa530d86fa0cbfd944547"
+                   "armeabi-v7a":  "3f5f3b19a2959d392d8ba9c8cbf365702177a8adf1881f459a2138f3c1d22f3e",
+                   "arm64-v8a":  "a4a563919219e12179040518814f348fa8d1adecb7ed358e58b500e4e2165947",
+                   "x86_64":  "a2418ce7fdb27881b9fde8074b707b88c22718b251e6dcdf6073830d1ca68eee"
                },
     "forceUpdate":  true,
-    "changelog":  "v1.0.88 Yenilikler:\r\n• Dizi İzleme \u0026 İntroyu Atla Kolaylığı: Dizi oynatıcıya (TV ve Mobil) Önceki/Sonraki Bölüm geçiş butonları eklendi; İntroyu Atla ve otomatik bölüm geçişleri sorunsuz hale getirildi.\r\n• WhatsApp Tarzı Yenilenen Canlı Destek: Sesli mesajlara hız (1x/1.5x/2x) ve dokun-sar oynatıcı, çift dokun beğeni, alıntıya atlama, hazır soru tuşları ve bildirimden hızlı yanıtlama eklendi; çevrimdışı yazılan mesajlar internet gelince otomatik iletilir.\r\n• İnternet Kesintisi Koruması ve Otomatik Devam: Bağlantı koptuğunda TV ve Mobilde anlık uyarı gösterilir; kanallar, yayın akışı (EPG) ve izlediğiniz yayın internet döndüğünde kaldığı yerden otomatik devam eder.\r\n• Canlı Afişler, Şeffaf Altyazı ve Yükleme Ekranı: Afişi olmayan veya yüklenen içerikler için şık görsel geçiş eklendi, yükleme arka planı canlandırıldı, altyazılardaki siyah kutu kaldırılıp şeffaf okunaklı görünüme geçildi.\r\n• Gerçek Ses Güçlendirici ve Akıllı Vitrin: TV\u0027ye Diyalog, Maksimum ve Gece Modu ses profilleri (mobilde %200\u0027e kadar ses artışı), 5 dakikada bir yenilenen Top 10/öneri vitrini ve +18 gizlilik koruması eklendi.\r\n• Akıcı Performans, Harici Oynatıcı ve Kumanda Rahatlığı: Harici oynatıcı dönüşünde kaldığınız sayfaya dönülür; TV ve Mobilde tüm takılmalar, kumanda odak kayıpları ve ekran taşmaları giderildi."
+    "changelog":  "v1.0.90 Yenilikler:\r\n• Dizi İzleme \u0026 İntroyu Atla Kolaylığı: Dizi oynatıcıya (TV ve Mobil) Önceki/Sonraki Bölüm geçiş butonları eklendi; İntroyu Atla ve otomatik bölüm geçişleri sorunsuz hale getirildi.\r\n• WhatsApp Tarzı Yenilenen Canlı Destek: Sesli mesajlara hız (1x/1.5x/2x) ve dokun-sar oynatıcı, çift dokun beğeni, alıntıya atlama, hazır soru tuşları ve bildirimden hızlı yanıtlama eklendi; çevrimdışı yazılan mesajlar internet gelince otomatik iletilir.\r\n• İnternet Kesintisi Koruması ve Otomatik Devam: Bağlantı koptuğunda TV ve Mobilde anlık uyarı gösterilir; kanallar, yayın akışı (EPG) ve izlediğiniz yayın internet döndüğünde kaldığı yerden otomatik devam eder.\r\n• Canlı Afişler, Şeffaf Altyazı ve Yükleme Ekranı: Afişi olmayan veya yüklenen içerikler için şık görsel geçiş eklendi, yükleme arka planı canlandırıldı, altyazılardaki siyah kutu kaldırılıp şeffaf okunaklı görünüme geçildi.\r\n• Gerçek Ses Güçlendirici ve Akıllı Vitrin: TV\u0027ye Diyalog, Maksimum ve Gece Modu ses profilleri (mobilde %200\u0027e kadar ses artışı), 5 dakikada bir yenilenen Top 10/öneri vitrini ve +18 gizlilik koruması eklendi.\r\n• Akıcı Performans, Harici Oynatıcı ve Kumanda Rahatlığı: Harici oynatıcı dönüşünde kaldığınız sayfaya dönülür; TV ve Mobilde tüm takılmalar, kumanda odak kayıpları ve ekran taşmaları giderildi."
 }
