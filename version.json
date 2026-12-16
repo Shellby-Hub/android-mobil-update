@@ -1,42 +1,42 @@
 {
-    "version":  "1.0.101",
-    "buildNumber":  101,
+    "version":  "1.0.102",
+    "buildNumber":  102,
     "releaseDate":  "2026-12-16",
-    "releaseTag":  "v1.0.101-b101",
-    "apkUrl":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.101-b101/alfa_iptv_player-arm64-v8a.apk",
+    "releaseTag":  "v1.0.102-b102",
+    "apkUrl":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.102-b102/alfa_iptv_player-arm64-v8a.apk",
     "apkSizeMB":  30.2,
     "apkUrls":  {
-                    "armeabi-v7a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.101-b101/alfa_iptv_player-armeabi-v7a.apk",
-                    "arm64-v8a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.101-b101/alfa_iptv_player-arm64-v8a.apk",
-                    "x86_64":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.101-b101/alfa_iptv_player-x86_64.apk"
+                    "armeabi-v7a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.102-b102/alfa_iptv_player-armeabi-v7a.apk",
+                    "arm64-v8a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.102-b102/alfa_iptv_player-arm64-v8a.apk",
+                    "x86_64":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.102-b102/alfa_iptv_player-x86_64.apk"
                 },
     "sha256":  {
-                   "armeabi-v7a":  "de47ca3ba139e8a719da6a4c544f7b9ceff5a323eb1d380f04eb75957b258527",
-                   "arm64-v8a":  "862046b61cc5c25ac2b5448b64aae46af1c7d11bb36283e0941ea53ff5af19c5",
-                   "x86_64":  "4d13eb3e8eb931d071ec30b7d78cb175b7d22355d7fcb36ca0938fe8faeded02"
+                   "armeabi-v7a":  "78f9b0807aff89044f423e7ee75c46ab1f87fabf6800be9f1eff97856e73c955",
+                   "arm64-v8a":  "2a0067f1c259100bcf0e1c61dea58df0bd417fb14f017e9aed47bbc2f630d1b4",
+                   "x86_64":  "f61e6f835fbc6b579f210d1f322b71651fe98c8faac4b7b8c516f48fd1bb783f"
                },
     "forceUpdate":  true,
-    "changelog":  "v1.0.101 Yenilikler:\r\n• Canlı TV Ses \u0026 Hızlı Geçiş: Tüm canlı kanallarda ses uyumluluğu artırıldı; kompakt hızlı kanal listesi ve sol-alt yayın bilgi kartıyla akıcı geçiş eklendi.\r\n• Otomatik Liste \u0026 Sıralama: Yeni eklenen film, dizi ve kanallar arka planda otomatik güncellenir; kategoriler yeniden eskiye sıralanır, uzun başlıklar üzerine gelince kayar.\r\n• Sinema Modu Oynatıcı: Otomatik odaklanan \"İntroyu Atla\", bitime 5 dk kala \"Sonraki Bölüme Geç\", film final önerileri ve basılı tuttukça hızlanan sarma eklendi.\r\n• Yeni Arama, Klavye \u0026 Geçmiş: TV\u0027nin kendi klavyesi ve telefon kumandası desteği, Türkçe harf toleranslı kategorili arama ekranı ve tam kumanda uyumlu Geçmiş sekmesi yenilendi.\r\n• Çocuk Modu, QR Giriş \u0026 Açılış: PIN korumalı \"+18 Gizle\" Çocuk Modu, anlık geri bildirimli QR giriş, kurulum sonu \"Aç\" penceresi ve yeni Obsidian Horizon açılış sahnesi eklendi.",
+    "changelog":  "v1.0.102 Yenilikler:\r\n• Canlı TV Ses \u0026 Hızlı Geçiş: Tüm canlı kanallarda ses uyumluluğu artırıldı; kompakt hızlı kanal listesi ve sol-alt yayın bilgi kartıyla akıcı geçiş eklendi.\r\n• Otomatik Liste \u0026 Sıralama: Yeni eklenen film, dizi ve kanallar arka planda otomatik güncellenir; kategoriler yeniden eskiye sıralanır, uzun başlıklar üzerine gelince kayar.\r\n• Sinema Modu Oynatıcı: Otomatik odaklanan \"İntroyu Atla\", bitime 5 dk kala \"Sonraki Bölüme Geç\", film final önerileri ve basılı tuttukça hızlanan sarma eklendi.\r\n• Yeni Arama, Klavye \u0026 Geçmiş: TV\u0027nin kendi klavyesi ve telefon kumandası desteği, Türkçe harf toleranslı kategorili arama ekranı ve tam kumanda uyumlu Geçmiş sekmesi yenilendi.\r\n• Çocuk Modu, QR Giriş \u0026 Açılış: PIN korumalı \"+18 Gizle\" Çocuk Modu, anlık geri bildirimli QR giriş, kurulum sonu \"Aç\" penceresi ve yeni Obsidian Horizon açılış sahnesi eklendi.",
     "delta":  {
                   "patchUrls":  {
-                                    "x86_64":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.101-b101/alfa_iptv_player-x86_64.patch",
-                                    "arm64-v8a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.101-b101/alfa_iptv_player-arm64-v8a.patch",
-                                    "armeabi-v7a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.101-b101/alfa_iptv_player-armeabi-v7a.patch"
+                                    "x86_64":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.102-b102/alfa_iptv_player-x86_64.patch",
+                                    "arm64-v8a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.102-b102/alfa_iptv_player-arm64-v8a.patch",
+                                    "armeabi-v7a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.102-b102/alfa_iptv_player-armeabi-v7a.patch"
                                 },
                   "baseSha256":  {
-                                     "x86_64":  "2bfeb9ae6aaaa54742374998b402817deb24ac9e805d47f30362eb2f2fa2b298",
-                                     "arm64-v8a":  "dceb411ed65f897ea7f345cc121b5ed8122249e115c4a3cba168269b29d80b15",
-                                     "armeabi-v7a":  "e29a1081ea0fa6f7599df161f85f73f7acf7d50c68b5262123164832f089f237"
+                                     "x86_64":  "4d13eb3e8eb931d071ec30b7d78cb175b7d22355d7fcb36ca0938fe8faeded02",
+                                     "arm64-v8a":  "862046b61cc5c25ac2b5448b64aae46af1c7d11bb36283e0941ea53ff5af19c5",
+                                     "armeabi-v7a":  "de47ca3ba139e8a719da6a4c544f7b9ceff5a323eb1d380f04eb75957b258527"
                                  },
                   "patchSha256":  {
-                                      "x86_64":  "2ffcc91b27138c2a412d47487179505ff7f89b804e96d5fe3c5060dc8b7f7e90",
-                                      "arm64-v8a":  "e38befc261588ca01c75f7cfd00a5ceed3a5132373bb57356a8c645a441b084b",
-                                      "armeabi-v7a":  "ce327b5ba4fda7b5f221257b9159c3843e036201788801d426ed885e5c2448a6"
+                                      "x86_64":  "d93686e3bae8d5979baba1946e1a7acddf4cf0ca0fcaac3dbfd4e03384b44c7b",
+                                      "arm64-v8a":  "44be833a3e002fecc31e8368d8d585c8f6d2ed33df7e7adfcab7ffcfec1f3db7",
+                                      "armeabi-v7a":  "d0c273a67106f13ebdf13cb748a1b3957e157e834e7adcd38d75e6c02a2cdaa8"
                                   },
                   "patchSizeMB":  {
-                                      "x86_64":  4.64,
-                                      "arm64-v8a":  4.66,
-                                      "armeabi-v7a":  5.02
+                                      "x86_64":  7.29,
+                                      "arm64-v8a":  7.31,
+                                      "armeabi-v7a":  7.68
                                   }
               }
 }
