@@ -1,42 +1,42 @@
 {
-    "version":  "1.0.104",
-    "buildNumber":  104,
-    "releaseDate":  "2026-12-19",
-    "releaseTag":  "v1.0.104-b104",
-    "apkUrl":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.104-b104/alfa_iptv_player-arm64-v8a.apk",
-    "apkSizeMB":  30.6,
+    "version":  "1.0.106",
+    "buildNumber":  106,
+    "releaseDate":  "2026-12-29",
+    "releaseTag":  "v1.0.106-b106",
+    "apkUrl":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.106-b106/alfa_iptv_player-arm64-v8a.apk",
+    "apkSizeMB":  30.9,
     "apkUrls":  {
-                    "armeabi-v7a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.104-b104/alfa_iptv_player-armeabi-v7a.apk",
-                    "arm64-v8a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.104-b104/alfa_iptv_player-arm64-v8a.apk",
-                    "x86_64":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.104-b104/alfa_iptv_player-x86_64.apk"
+                    "armeabi-v7a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.106-b106/alfa_iptv_player-armeabi-v7a.apk",
+                    "arm64-v8a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.106-b106/alfa_iptv_player-arm64-v8a.apk",
+                    "x86_64":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.106-b106/alfa_iptv_player-x86_64.apk"
                 },
     "sha256":  {
-                   "armeabi-v7a":  "84a430e6df006a4b540bb81f7daf8efd61327b33041808c3cac466b498fa8054",
-                   "arm64-v8a":  "a6151d7f009d89898455b41af7ff682187c69f3c8c649b3dd89123969900c9fe",
-                   "x86_64":  "56ab2a42ebbf27fcdefd04e6f041324035e6d838c4124ddc1f08f9d42f525472"
+                   "armeabi-v7a":  "95211099579aa57ea10933c2814acf5827f2047272b7a4add5f29f239739373d",
+                   "arm64-v8a":  "b230748bf8e4e3f6b2c9320d508df6dfe7c341e5614fa0fbcd19a6b1a89835f7",
+                   "x86_64":  "ad4ec806a953e611ff79d64bdf9de2d43faba73051fa6a561c1b7fba18de8b37"
                },
     "forceUpdate":  true,
-    "changelog":  "v1.0.104 Yenilikler:\r\n• Yeni Telefon Kumandası: Aynı Wi-Fi\u0027de otomatik, farklı ağlarda (4G/5G) QR kod veya 6 haneli kodla TV\u0027nizi yönetin; sesli arama, otomatik klavye, Source (HDMI) tuşu ve adım adım bağlantı rehberi eklendi.\r\n• Güncel Türkiye Top 10 \u0026 İzlemeye Devam Et: Top 10 listesi her gece 00:00 sonrası Türkiye gündemine göre otomatik yenilenir; İzlemeye Devam Et bölümüne Temizle butonu, tekli kaldırma (OK basılı tut) ve kırmızı ilerleme çubuğu eklendi.\r\n• Yenilenen Oynatıcı \u0026 Ses/Altyazı: İntroyu Atla (1.5 dk) ve Sonraki Bölüme Geç kartları kumandayla tam uyumlu hale getirildi; Ses ve Altyazı penceresi 3 sütunlu ferah sinema tasarımına yenilendi.\r\n• Canlı TV \u0026 Belirgin TV Odağı: Canlı TV\u0027ye girince ilk kanalın otomatik açılması kapatıldı, tam ekran kanal geçiş yönü düzenlendi ve tüm TV buton/kart odak çerçeveleri Netflix tarzında belirginleştirildi.\r\n• Performans, Arama \u0026 Harici Oynatıcılar: Yükleme ve geçiş animasyonları 60 FPS akıcılığa çıkarıldı; Türkçe harf uyumlu arama, QR TV girişi ve uygulama içi harici oynatıcı kurulumları iyileştirildi.",
+    "changelog":  "v1.0.106 Yenilikler:\r\n• Oyuncu Filmografisi: Film ve dizi detaylarında oyunculara tıklayarak IPTV listenizdeki tüm film ve dizilerini (Filmler / Diziler filtreli) anında listeleyip izleyebilirsiniz.\r\n• Türkiye\u0027de Bugün Top 50 \u0026 Ultra Hızlı Açılış: Popüler listesi Top 50\u0027ye yükseltildi ve her gece 00:00 sonrası güncel gündemle yenilenir; Android TV açılışı saniyelere indirildi ve yeni yükleme efektleri eklendi.\r\n• Canlı TV Geri Sarma (Timeshift): Destekli kanallarda Yayın Akışı (EPG) üzerinden kaçırdığınız programları ileri/geri sararak izleyebilirsiniz.\r\n• Akıllı Arama \u0026 TV Klavyesi: 300.000+ içerikli büyük arşivlerde donmadan çalışan yeni arama motoru, yazım sonrası canlı yükleme göstergesi ve Android TV sistem klavyesiyle tam kumanda uyumu getirildi.\r\n• Akıcı Oynatıcı \u0026 2 GB RAM TV Box Optimizasyonu: Düşük RAM\u0027li TV kutularında donma ve atma sorunları giderildi; mobil PiP (küçük pencere) geçişi, telefon aramasında kesintisiz oynatma ve benzer içerikler listesi iyileştirildi.\r\n• TV Güncelleme Ekranı \u0026 Canlı Destek: TV güncelleme ekranında kumandayla sağa geçip sürüm notlarını kaydırarak tam okuma desteği ve canlı destekte modern arayüz iyileştirmeleri eklendi.",
     "delta":  {
                   "patchUrls":  {
-                                    "x86_64":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.104-b104/alfa_iptv_player-x86_64.patch",
-                                    "arm64-v8a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.104-b104/alfa_iptv_player-arm64-v8a.patch",
-                                    "armeabi-v7a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.104-b104/alfa_iptv_player-armeabi-v7a.patch"
+                                    "x86_64":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.106-b106/alfa_iptv_player-x86_64.patch",
+                                    "arm64-v8a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.106-b106/alfa_iptv_player-arm64-v8a.patch",
+                                    "armeabi-v7a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.106-b106/alfa_iptv_player-armeabi-v7a.patch"
                                 },
                   "baseSha256":  {
-                                     "x86_64":  "f61e6f835fbc6b579f210d1f322b71651fe98c8faac4b7b8c516f48fd1bb783f",
-                                     "arm64-v8a":  "2a0067f1c259100bcf0e1c61dea58df0bd417fb14f017e9aed47bbc2f630d1b4",
-                                     "armeabi-v7a":  "78f9b0807aff89044f423e7ee75c46ab1f87fabf6800be9f1eff97856e73c955"
+                                     "x86_64":  "56ab2a42ebbf27fcdefd04e6f041324035e6d838c4124ddc1f08f9d42f525472",
+                                     "arm64-v8a":  "a6151d7f009d89898455b41af7ff682187c69f3c8c649b3dd89123969900c9fe",
+                                     "armeabi-v7a":  "84a430e6df006a4b540bb81f7daf8efd61327b33041808c3cac466b498fa8054"
                                  },
                   "patchSha256":  {
-                                      "x86_64":  "f8a60878e22f06577d530de8ecabdb2c9851f73ead919d61b00be05848c386ee",
-                                      "arm64-v8a":  "ecf201f0a223256924526b5da5bd9d7e3f89e4e14308f244295195c17098092a",
-                                      "armeabi-v7a":  "185ed2d58ae5d41d526c8bcb833d8611f0f7c4a91a099bcf68de7f8bb75b0446"
+                                      "x86_64":  "845e72ad87c23f3424043969e4af6467cc983d75a4840893bab715c7623b9d20",
+                                      "arm64-v8a":  "f41939b249c483117999c082973236bfd128fd97f3f405e3474120572301a118",
+                                      "armeabi-v7a":  "bc456f8f6e7397e05cee4d2007c14e0e40a7f2825cc8e58fda50ca822486da9e"
                                   },
                   "patchSizeMB":  {
-                                      "x86_64":  7.52,
-                                      "arm64-v8a":  7.54,
-                                      "armeabi-v7a":  7.91
+                                      "x86_64":  7.64,
+                                      "arm64-v8a":  7.67,
+                                      "armeabi-v7a":  8.02
                                   }
               }
 }
