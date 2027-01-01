@@ -1,42 +1,42 @@
 {
-    "version":  "1.0.106",
-    "buildNumber":  106,
-    "releaseDate":  "2026-12-29",
-    "releaseTag":  "v1.0.106-b106",
-    "apkUrl":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.106-b106/alfa_iptv_player-arm64-v8a.apk",
-    "apkSizeMB":  30.9,
+    "version":  "1.0.107",
+    "buildNumber":  107,
+    "releaseDate":  "2027-01-01",
+    "releaseTag":  "v1.0.107-b107",
+    "apkUrl":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.107-b107/alfa_iptv_player-arm64-v8a.apk",
+    "apkSizeMB":  31,
     "apkUrls":  {
-                    "armeabi-v7a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.106-b106/alfa_iptv_player-armeabi-v7a.apk",
-                    "arm64-v8a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.106-b106/alfa_iptv_player-arm64-v8a.apk",
-                    "x86_64":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.106-b106/alfa_iptv_player-x86_64.apk"
+                    "armeabi-v7a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.107-b107/alfa_iptv_player-armeabi-v7a.apk",
+                    "arm64-v8a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.107-b107/alfa_iptv_player-arm64-v8a.apk",
+                    "x86_64":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.107-b107/alfa_iptv_player-x86_64.apk"
                 },
     "sha256":  {
-                   "armeabi-v7a":  "95211099579aa57ea10933c2814acf5827f2047272b7a4add5f29f239739373d",
-                   "arm64-v8a":  "b230748bf8e4e3f6b2c9320d508df6dfe7c341e5614fa0fbcd19a6b1a89835f7",
-                   "x86_64":  "ad4ec806a953e611ff79d64bdf9de2d43faba73051fa6a561c1b7fba18de8b37"
+                   "armeabi-v7a":  "16f77262a1cb91214f2e22b86ae1f844f459f75512dc5d7f327816a0304433db",
+                   "arm64-v8a":  "ee90b5b55b115edb93ee75e404c273ba464906da497ff510e1e944eede1e8da9",
+                   "x86_64":  "6023b3cfcd9f3162acf402ad64ae70edb36cb390afcb129e6f74eed22f03f022"
                },
     "forceUpdate":  true,
-    "changelog":  "v1.0.106 Yenilikler:\r\n• Oyuncu Filmografisi: Film ve dizi detaylarında oyunculara tıklayarak IPTV listenizdeki tüm film ve dizilerini (Filmler / Diziler filtreli) anında listeleyip izleyebilirsiniz.\r\n• Türkiye\u0027de Bugün Top 50 \u0026 Ultra Hızlı Açılış: Popüler listesi Top 50\u0027ye yükseltildi ve her gece 00:00 sonrası güncel gündemle yenilenir; Android TV açılışı saniyelere indirildi ve yeni yükleme efektleri eklendi.\r\n• Canlı TV Geri Sarma (Timeshift): Destekli kanallarda Yayın Akışı (EPG) üzerinden kaçırdığınız programları ileri/geri sararak izleyebilirsiniz.\r\n• Akıllı Arama \u0026 TV Klavyesi: 300.000+ içerikli büyük arşivlerde donmadan çalışan yeni arama motoru, yazım sonrası canlı yükleme göstergesi ve Android TV sistem klavyesiyle tam kumanda uyumu getirildi.\r\n• Akıcı Oynatıcı \u0026 2 GB RAM TV Box Optimizasyonu: Düşük RAM\u0027li TV kutularında donma ve atma sorunları giderildi; mobil PiP (küçük pencere) geçişi, telefon aramasında kesintisiz oynatma ve benzer içerikler listesi iyileştirildi.\r\n• TV Güncelleme Ekranı \u0026 Canlı Destek: TV güncelleme ekranında kumandayla sağa geçip sürüm notlarını kaydırarak tam okuma desteği ve canlı destekte modern arayüz iyileştirmeleri eklendi.",
+    "changelog":  "v1.0.107 Yenilikler:\r\n• Çok Daha Hızlı Arama \u0026 Sesli Arama: 300.000+ içerikli büyük listelerde Canlı TV, Film ve Dizi aramaları artık bekletmeden saniyeler içinde sonuç verir; TV kumanda mikrofonuyla söyledikleriniz doğrudan arama kutusuna yazılıp aranır, ses servisi kapalı cihazlarda anlaşılır bilgi mesajı gösterilir ve harfler arası yazma süresi rahatlatıldı.\r\n• Android TV Sistem Klavyesi \u0026 Kumanda Uyumu: Android TV ve TV Box cihazlarda (Android 14 dahil) arama, kategori arama ve giriş kutularına tıklayınca klavyenin açılmama sorunu giderildi; telefon kumandasında yazım ve bağlantı kararlılığı artırıldı.\r\n• Yenilenen TV Arayüzü \u0026 Yeni İkon: Android TV yan menüsü, ana ekran vitrini, film/dizi başlıkları ve oynatıcı kanal/zaman çubuğu daha modern ve akıcı hale getirildi; uygulama ikonu ve TV ana ekran afişi yenilendi.\r\n• Saniyeler İçinde Açılış \u0026 2 GB RAM TV Box Desteği: İlk açılış ve ana ekran yüklenmesi çok hızlandırıldı, akıcı yükleme efektleri eklendi; 2 GB RAM\u0027li TV Box cihazlarda donma ve uygulamadan atma sorunları giderildi.\r\n• Canlı TV Geri Sarma (Timeshift) \u0026 Oynatıcı İyileştirmeleri: Destekli canlı kanallarda Yayın Akışı (EPG) üzerinden kaçırılan programları ileri/geri sararak izleme eklendi; TV oynatıcıdaki alt yeşil çizgi ve bellek sızıntıları düzeltildi, mobilde Sonraki Bölüm kartına hızlı geçiş ve kapatma butonları eklendi.\r\n• Oyuncu Filmografisi \u0026 Akıcı Güncelleme Ekranı: Oyuncu adına tıklayınca listedeki tüm film ve dizilerinin eksiksiz açılması iyileştirildi; güncelleme ekranı hızlandırılıp daha akıcı hale getirildi.",
     "delta":  {
                   "patchUrls":  {
-                                    "x86_64":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.106-b106/alfa_iptv_player-x86_64.patch",
-                                    "arm64-v8a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.106-b106/alfa_iptv_player-arm64-v8a.patch",
-                                    "armeabi-v7a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.106-b106/alfa_iptv_player-armeabi-v7a.patch"
+                                    "x86_64":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.107-b107/alfa_iptv_player-x86_64.patch",
+                                    "arm64-v8a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.107-b107/alfa_iptv_player-arm64-v8a.patch",
+                                    "armeabi-v7a":  "https://github.com/Shellby-Hub/android-mobil-update/releases/download/v1.0.107-b107/alfa_iptv_player-armeabi-v7a.patch"
                                 },
                   "baseSha256":  {
-                                     "x86_64":  "56ab2a42ebbf27fcdefd04e6f041324035e6d838c4124ddc1f08f9d42f525472",
-                                     "arm64-v8a":  "a6151d7f009d89898455b41af7ff682187c69f3c8c649b3dd89123969900c9fe",
-                                     "armeabi-v7a":  "84a430e6df006a4b540bb81f7daf8efd61327b33041808c3cac466b498fa8054"
+                                     "x86_64":  "ad4ec806a953e611ff79d64bdf9de2d43faba73051fa6a561c1b7fba18de8b37",
+                                     "arm64-v8a":  "b230748bf8e4e3f6b2c9320d508df6dfe7c341e5614fa0fbcd19a6b1a89835f7",
+                                     "armeabi-v7a":  "95211099579aa57ea10933c2814acf5827f2047272b7a4add5f29f239739373d"
                                  },
                   "patchSha256":  {
-                                      "x86_64":  "845e72ad87c23f3424043969e4af6467cc983d75a4840893bab715c7623b9d20",
-                                      "arm64-v8a":  "f41939b249c483117999c082973236bfd128fd97f3f405e3474120572301a118",
-                                      "armeabi-v7a":  "bc456f8f6e7397e05cee4d2007c14e0e40a7f2825cc8e58fda50ca822486da9e"
+                                      "x86_64":  "4d1899bd1a30fdc701afa8159a00f32636bda1233a061b94f1b55cce2de6acf6",
+                                      "arm64-v8a":  "c68565d152c07624d87c0317f645025f77cc278a5288496b589e1eec5ac8d069",
+                                      "armeabi-v7a":  "b1e56ffad180dcf936e45955080eb18ca32a65b8f0c15d8aaa75f97880803e37"
                                   },
                   "patchSizeMB":  {
-                                      "x86_64":  7.64,
-                                      "arm64-v8a":  7.67,
-                                      "armeabi-v7a":  8.02
+                                      "x86_64":  7.78,
+                                      "arm64-v8a":  7.81,
+                                      "armeabi-v7a":  8.19
                                   }
               }
 }
